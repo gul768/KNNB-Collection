@@ -1,180 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Shop | KNNB Collection</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop all | KNNB Collection</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
-
 <header>
-
-<a href="index.html" class="logo">
-
-<img src="images/logo.png" class="logo-img">
-
-<span>KNNB <em>Collection</em></span>
-
-</a>
-
-<nav>
-
-<a href="index.html">Home</a>
-
-<a href="products.html" class="active">Shop</a>
-
-<a href="about.html">About</a>
-
-<a href="contact.html">Contact</a>
-
-</nav>
-
-
-
+<a href="index.html" class="logo"><img src="images/logo.png" alt="KNNB Collection"></a>
+<nav><a href="index.html">Home</a><a href="products.html" class=active>Shop all</a><a href="2piece.html">2 Piece</a><a href="3piece.html">3 Piece</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
 </header>
-
-<!-- Hero -->
-
-<section class="hero">
-
-<div class="hero-tag">
-
-KNNB COLLECTION
-
-</div>
-
-<h1>
-
-Shop Our Collections
-
-</h1>
-
-<p>
-
-Choose your favorite collection below.
-
-</p>
-
-</section>
-
-<!-- Collections -->
-
-<section>
-
-<div class="section-header">
-
-<h2>
-
-Collections
-
-</h2>
-
-<div class="divider"></div>
-
-</div>
-
-<div class="grid">
-
-<!-- 2 Piece -->
-
-<div class="card">
-
-<div class="card-img">
-<a href="2piece.html"><img src="images/black2_2piece.jpeg" alt="2 Piece" >
-</a>
-
-
-</div>
-
-<div class="card-body">
-
-<h3>
-
-2 Piece Collection
-
-</h3>
-
-<p>
-
-Elegant Lawn Dresses
-
-</p>
-
-<br>
-
-<a href="2piece.html"
-
-class="btn-card btn-card-buy">
-
-View Collection
-
-</a>
-
-</div>
-
-</div>
-
-<!-- 3 Piece -->
-
-<div class="card">
-
-<div class="card-img">
-
-<a href="3piece.html"><img src="images/purple_3piece.jpeg" alt="3 Piece"></a>
-
-</div>
-
-<div class="card-body">
-
-<h3>
-
-3 Piece Collection
-
-</h3>
-
-<p>
-
-Luxury Lawn Collection
-
-</p>
-
-<br>
-
-<a href="3piece.html"
-
-class="btn-card btn-card-buy">
-
-View Collection
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
+<main>
+<section><h1>All winter suits</h1><p class="jump"><a href="#low">Under Rs. 2,000</a><a href="#mid">Rs. 2,000 to 3,999</a><a href="#high">Rs. 4,000 and above</a></p></section>
+<section id="low"><h2>Under Rs. 2,000</h2><div class="grid" data-min="0" data-max="1999"></div></section>
+<section id="mid"><h2>Rs. 2,000 to 3,999</h2><div class="grid" data-min="2000" data-max="3999"></div></section>
+<section id="high"><h2>Rs. 4,000 and above</h2><div class="grid" data-min="4000" data-max="999999"></div></section>
+</main>
 <footer>
-
-<div class="footer-bottom">
-
-© 2026 KNNB Collection | All Rights Reserved
-
-</div>
-
+<p><b>KNNB Collection</b></p>
+<p>WhatsApp +92 334 8945657 · knnbcollection@gmail.com · Pakistan</p>
+<p>© 2026 KNNB Collection. All rights reserved.</p>
 </footer>
-
+<div id="toast" role="status"></div>
+<dialog id="viewer"><form method="dialog"><button>Close</button></form><div id="viewer-imgs"></div></dialog>
+<script src="products.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
-```

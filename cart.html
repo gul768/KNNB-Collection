@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart | KNNB Collection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="index.html" class="logo"><img src="images/logo.png" alt="KNNB Collection"></a>
+<nav><a href="index.html">Home</a><a href="products.html">Shop all</a><a href="2piece.html">2 Piece</a><a href="3piece.html">3 Piece</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+</header>
+<main>
+<section class="narrow"><h1>Your cart</h1><div id="cart"></div>
+<form id="order"><h2>Delivery details</h2><label>Name<input name="name" required></label><label>Phone<input name="phone" type="tel" required></label><label>City<input name="city" required></label><label>Address<textarea name="address" rows="3" required></textarea></label>
+<button class="btn">Order on WhatsApp</button><p>This opens WhatsApp with your order written out. Press send there to place it. Delivery charges are confirmed in the chat.</p></form></section>
+</main>
+<footer>
+<p><b>KNNB Collection</b></p>
+<p>WhatsApp +92 334 8945657 · knnbcollection@gmail.com · Pakistan</p>
+<p>© 2026 KNNB Collection. All rights reserved.</p>
+</footer>
+<div id="toast" role="status"></div>
+<dialog id="viewer"><form method="dialog"><button>Close</button></form><div id="viewer-imgs"></div></dialog>
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
